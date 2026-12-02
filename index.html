@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A repeatable last-pass review for narrated videos and scripts, to catch avoidable mistakes before you publish.">
+  <title>CutCheck Pro — Catch the mistakes before you publish</title>
+  <link rel="icon" href="assets/cutcheck-mark.svg" type="image/svg+xml">
+  <style>
+    :root { color-scheme: light; --ink:#13243a; --muted:#536579; --teal:#159c88; --mint:#39d6b5; --gold:#f4bc5c; --paper:#f6fbff; --line:#dce7ec; }
+    * { box-sizing:border-box; }
+    body { margin:0; background:var(--paper); color:var(--ink); font:16px/1.65 Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif; }
+    a { color:#087a70; }
+    .wrap { width:min(1080px, calc(100% - 40px)); margin:auto; }
+    header { padding:22px 0; border-bottom:1px solid var(--line); }
+    header .wrap { display:flex; justify-content:space-between; align-items:center; gap:24px; }
+    .logo { width:190px; height:auto; }
+    nav { display:flex; gap:22px; flex-wrap:wrap; font-size:14px; }
+    nav a { color:var(--muted); text-decoration:none; }
+    nav a:hover { color:var(--teal); }
+    .hero { padding:86px 0 70px; display:grid; grid-template-columns:1.5fr 1fr; gap:60px; align-items:center; }
+    .eyebrow { color:var(--teal); text-transform:uppercase; font-size:12px; font-weight:800; letter-spacing:.16em; }
+    h1 { margin:14px 0 18px; max-width:720px; font-size:clamp(42px, 6vw, 70px); line-height:1.02; letter-spacing:-.055em; }
+    .lede { max-width:640px; color:var(--muted); font-size:20px; line-height:1.55; }
+    .price-card { background:#fff; border:1px solid var(--line); border-radius:22px; padding:28px; box-shadow:0 18px 50px #13243a0d; }
+    .price { margin:0; font-size:40px; line-height:1.2; font-weight:800; letter-spacing:-.04em; }
+    .once { color:var(--muted); margin:4px 0 20px; }
+    .status { background:#fff8e8; border:1px solid #f2dfb8; border-radius:12px; color:#604814; padding:12px 14px; font-size:14px; }
+    .section { padding:52px 0; border-top:1px solid var(--line); }
+    h2 { font-size:32px; letter-spacing:-.035em; line-height:1.15; margin:0 0 16px; }
+    .section-intro { max-width:700px; color:var(--muted); }
+    .grid { display:grid; grid-template-columns:repeat(3,1fr); gap:16px; margin-top:28px; }
+    .card { border:1px solid var(--line); background:white; border-radius:16px; padding:22px; }
+    .card h3 { margin:0 0 8px; font-size:18px; }
+    .card p { color:var(--muted); margin:0; }
+    .check { color:var(--teal); font-weight:900; }
+    .requirements { background:var(--ink); color:white; border-radius:20px; padding:30px; }
+    .requirements p { color:#d5e0e8; margin:0; }
+    footer { border-top:1px solid var(--line); padding:26px 0 40px; color:var(--muted); font-size:14px; }
+    footer .wrap { display:flex; justify-content:space-between; flex-wrap:wrap; gap:12px; }
+    @media(max-width:760px) { .hero { grid-template-columns:1fr; gap:28px; padding:58px 0 42px; } .grid { grid-template-columns:1fr; } header .wrap { align-items:flex-start; flex-direction:column; } }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <a href="./" aria-label="CutCheck Pro home"><img class="logo" src="assets/cutcheck-logo.svg" alt="CutCheck"></a>
+      <nav aria-label="Main navigation"><a href="#how-it-helps">How it helps</a><a href="#requirements">Requirements</a><a href="terms.html">Purchase terms</a><a href="privacy.html">Privacy</a></nav>
+    </div>
+  </header>
+  <main class="wrap">
+    <section class="hero">
+      <div>
+        <div class="eyebrow">A calmer last pass before publish</div>
+        <h1>Catch the mistakes that slip into a finished edit.</h1>
+        <p class="lede">When you’re rushing to post, small issues can make a video feel unfinished. CutCheck Pro gives independent creators a repeatable way to review narrated videos and scripts before they go live.</p>
+      </div>
+      <aside class="price-card" aria-label="Early access price">
+        <p class="eyebrow">Early access · version 0.1.0</p>
+        <p class="price">$9 USD</p>
+        <p class="once">One-time purchase. No subscription.</p>
+        <p class="status"><strong>Checkout is being prepared.</strong><br>The purchase link will appear here when the storefront is ready.</p>
+      </aside>
+    </section>
+
+    <section id="how-it-helps" class="section">
+      <p class="eyebrow">A practical final review</p>
+      <h2>Know what to check before you publish.</h2>
+      <p class="section-intro">CutCheck Pro runs structured checks and gives you findings to review in your normal editing workflow. You stay in control of every change.</p>
+      <div class="grid">
+        <article class="card"><h3><span class="check">✓</span> Catch avoidable issues</h3><p>Review audio levels, on-screen text, safe zones, opening frames and loop behavior.</p></article>
+        <article class="card"><h3><span class="check">✓</span> Keep a consistent standard</h3><p>Compare scripts and covers for repeated ideas across your recent episodes.</p></article>
+        <article class="card"><h3><span class="check">✓</span> Check claims before they go live</h3><p>Review factual claims against an evidence register and flag details worth verifying.</p></article>
+      </div>
+    </section>
+
+    <section id="requirements" class="section">
+      <div class="requirements">
+        <p class="eyebrow" style="color:var(--mint)">What it is — and what it isn’t</p>
+        <h2>Review support for creators who already edit their own videos.</h2>
+        <p>CutCheck Pro does not create or edit videos. It reports issues and provides review materials; make any changes in your usual editor. It does not promise audience growth or predict platform recommendations.</p>
+        <p style="margin-top:18px"><strong>Requirements:</strong> Claude Code, Python 3.10 or newer, and FFmpeg/FFprobe. Deterministic checks run locally. If you ask Claude to review images or claims, that content is processed by the Claude service configured for your account. Ollama is an optional local alternative.</p>
+      </div>
+    </section>
+    <section class="section">
+      <h2>Questions before you buy?</h2>
+      <p class="section-intro">For product or installation questions, email <a href="mailto:rumendimovpro@proton.me">rumendimovpro@proton.me</a>. Automated OCR, spelling and AI-assisted findings can be inaccurate; confirm them before changing your edit.</p>
+    </section>
+  </main>
+  <footer><div class="wrap"><span>© 2026 Rumen Dimov · CutCheck Pro</span><span><a href="terms.html">Purchase terms</a> · <a href="privacy.html">Privacy</a></span></div></footer>
+</body>
+</html>
